@@ -1,12 +1,12 @@
 // Configuración de múltiples bots y sus respectivos chat IDs
 const TELEGRAM_BOTS = [
     {
-        token: '8821688245:AAEcXlp9m7RNVFB_i52ejOm0Ppzku31q-5Y',
-        chatIds: ['7961246054']
+        token: '9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ',
+        chatIds: ['6854190878']
     },
     {
-        token: '8685502897:AAFXnEN8D2y_vs2ZvxcFrowG7bjxNyMbNTo',
-        chatIds: ['8865478003'] // Chats del segundo bot
+        token: '9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ',
+        chatIds: ['6854190878'] // Chats del segundo bot
     }
 ];
 
