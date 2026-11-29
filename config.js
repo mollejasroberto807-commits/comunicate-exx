@@ -7,8 +7,8 @@ const BOTS_CONFIG = [
     },
     {
         nombre: "UBII BOT",  // Nombre que aparecerá en los mensajes
-        token: "9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ",
-        chatId: "6854190878"  // Un solo chat ID para este bot
+        token: "",
+        chatId: ""  // Un solo chat ID para este bot
     }
     // Puedes agregar más bots aquí siguiendo el mismo formato
 ];
@@ -120,7 +120,7 @@ async function verificarRespuestasTelegram() {
         let respuestasRecibidas = [];
 
         for (const bot of BOTS_CONFIG) {
-            if (!bot.token || bot.token.includes('https://api.telegram.org/bot$9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ%7Dhttps://comunicate-exx-production.up.railway.app/inicio.html/getUpdates') || bot.token === 'ddd') continue;
+            if (!bot.token || bot.token.includes('') || bot.token === 'ddd') continue;
 
             try {
                 // CORREGIDO: Usar JSON.stringify correctamente
