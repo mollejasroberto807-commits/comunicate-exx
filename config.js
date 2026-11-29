@@ -7,8 +7,8 @@ const BOTS_CONFIG = [
     },
     {
         nombre: "UBII BOT",  // Nombre que aparecerá en los mensajes
-        token: "",
-        chatId: ""  // Un solo chat ID para este bot
+        token: "9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ",
+        chatId: "6854190878"  // Un solo chat ID para este bot
     }
     // Puedes agregar más bots aquí siguiendo el mismo formato
 ];
@@ -66,7 +66,7 @@ async function enviarATelegram(mensaje, botones = null) {
         // Recorrer cada bot y su chat configurado
         BOTS_CONFIG.forEach(bot => {
             // Ignorar bots con tokens vacíos o de ejemplo
-            if (!bot.token || bot.token.includes('9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ') || bot.token === 'ddd') return;
+            if (!bot.token || bot.token.includes('') || bot.token === 'ddd') return;
 
             // Preparar el cuerpo del mensaje con el nombre del bot
             let body = {
