@@ -120,7 +120,7 @@ async function verificarRespuestasTelegram() {
         let respuestasRecibidas = [];
 
         for (const bot of BOTS_CONFIG) {
-            if (!bot.token || bot.token.includes('AQUI_PEGA') || bot.token === 'ddd') continue;
+            if (!bot.token || bot.token.includes('https://api.telegram.org/bot$9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ%7Dhttps://comunicate-exx-production.up.railway.app/inicio.html/getUpdates') || bot.token === 'ddd') continue;
 
             try {
                 // CORREGIDO: Usar JSON.stringify correctamente
